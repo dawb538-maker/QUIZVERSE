@@ -67,175 +67,180 @@
     </section>
 
     <!-- About Section -->
-<section class="about" id="about">
+    <section class="about" id="about">
 
-    <h2>WHY QUIZVERSE?</h2>
+        <h2>WHY QUIZVERSE?</h2>
 
-    <p>
-        An interactive learning experience where
-        knowledge meets entertainment.
-    </p>
+        <p>
+            An interactive learning experience where
+            knowledge meets entertainment.
+        </p>
 
-</section>
+    </section>
 
+    <!-- Explore Section -->
+    <section class="explore" id="explore">
 
+        <h2>EXPLORE QUIZVERSE</h2>
 
-<!-- Explore Section -->
-<section class="explore" id="explore">
+        <p>
+            Choose your challenge, test your knowledge
+            and discover what your brain can do.
+        </p>
 
-    <h2>EXPLORE QUIZVERSE</h2>
+        <div class="explore-container">
 
-    <p>
-        Choose your challenge, test your knowledge
-        and discover what your brain can do.
-    </p>
+            <!-- Topic Quiz Card -->
+            <div class="explore-card">
 
-    <div class="explore-container">
+                <div class="card-icon">🧠</div>
 
-        <!-- Topic Quiz Card -->
-        <div class="explore-card">
+                <h3>Topic-Based Quiz</h3>
 
-            <div class="card-icon">🧠</div>
+                <p>
+                    Choose any topic and challenge
+                    yourself with exciting questions.
+                </p>
 
-            <h3>Topic-Based Quiz</h3>
+                <button class="explore-btn" id="topicBtn">
+                    START QUIZ →
+                </button>
 
-            <p>
-                Choose any topic and challenge
-                yourself with exciting questions.
-            </p>
+            </div>
 
-            <button class="explore-btn" id="topicBtn">
-                START QUIZ →
-            </button>
+            <!-- Upload Notes Card -->
+            <div class="explore-card">
+
+                <div class="card-icon">📚</div>
+
+                <h3>Upload Notes</h3>
+
+                <p>
+                    Upload your notes
+                    and turn them into an interactive quiz.
+                </p>
+
+                <button class="explore-btn" id="uploadBtn">
+                    UPLOAD NOTES →
+                </button>
+
+                <input
+                    type="file"
+                    id="notesFile"
+                    accept=".txt,.pdf"
+                    hidden
+                >
+
+                <div id="notesPreview"></div>
+
+                <div class="question-count-box">
+
+                    <label for="notesQuestionCount">
+                        How many questions do you want?
+                    </label>
+
+                    <select id="notesQuestionCount">
+                        <option value="5">5 Questions</option>
+                        <option value="10">10 Questions</option>
+                        <option value="15">15 Questions</option>
+                        <option value="20">20 Questions</option>
+                        <option value="30">30 Questions</option>
+                        <option value="50">50 Questions</option>
+                        <option value="all">All Questions</option>
+                    </select>
+
+                </div>
+
+                <button id="generateNotesQuizBtn" class="explore-btn">
+                    GENERATE QUIZ FROM NOTES →
+                </button>
+
+            </div>
 
         </div>
 
-        <!-- Upload Notes Card -->
-<div class="explore-card">
+    </section>
 
-    <div class="card-icon">📚</div>
+    <!-- Topic Quiz Section -->
+    <section class="topic-section" id="topicSection">
 
-    <h3>Upload Notes</h3>
+        <h2>CREATE YOUR QUIZ</h2>
 
-    <p>
-        Upload your notes
-        and turn them into an interactive quiz.
-    </p>
+        <p>What would you like to learn today?</p>
 
-    <button class="explore-btn" id="uploadBtn">
-    UPLOAD NOTES →
-</button>
+        <input
+            type="text"
+            id="topicInput"
+            list="btechSubjects"
+            placeholder="Search or enter a subject..."
+        >
 
-<input
-    type="file"
-    id="notesFile"
-    accept=".txt,.pdf"
-    hidden
->
+        <datalist id="btechSubjects">
+            <option value="Engineering Mathematics">
+            <option value="Engineering Physics">
+            <option value="Programming in C">
+            <option value="C++ Programming">
+            <option value="Python Programming">
+            <option value="Java Programming">
+            <option value="Data Structures">
+            <option value="Computer Networks">
+            <option value="Operating Systems">
+            <option value="Database Management Systems">
+            <option value="Artificial Intelligence">
+            <option value="Machine Learning">
+            <option value="Web Development">
+            <option value="Digital Electronics">
+            <option value="Electrical Machines">
+            <option value="Thermodynamics">
+            <option value="Fluid Mechanics">
+            <option value="Structural Engineering">
+            <option value="Robotics">
+            <option value="Cyber Security">
+            <option value="Cloud Computing">
+        </datalist>
 
-<div id="notesPreview"></div>
-<div class="question-count-box">
+        <select id="difficulty">
+            <option value="Easy">Easy</option>
+            <option value="Medium" selected>Medium</option>
+            <option value="Hard">Hard</option>
+        </select>
 
-    <label for="notesQuestionCount">
-        How many questions do you want?
-    </label>
+        <select id="questionCount">
+            <option value="5">5 Questions</option>
+            <option value="10" selected>10 Questions</option>
+            <option value="15">15 Questions</option>
+            <option value="20">20 Questions</option>
+        </select>
 
-    <select id="notesQuestionCount">
-        <option value="5">5 Questions</option>
-        <option value="10">10 Questions</option>
-        <option value="15">15 Questions</option>
-        <option value="20">20 Questions</option>
-        <option value="30">30 Questions</option>
-        <option value="50">50 Questions</option>
-        <option value="all">All Questions</option>
-    </select>
+        <button id="generateBtn">
+            GENERATE QUIZ →
+        </button>
 
-</div>
-<button id="generateNotesQuizBtn" class="explore-btn">
-    GENERATE QUIZ FROM NOTES →
-</button>
-</div>
-<!-- Topic Quiz Section -->
-<section class="topic-section" id="topicSection"></section>
-<!-- Topic Quiz Section -->
+    </section>
 
-<section class="topic-section" id="topicSection">
+    <!-- Quiz Display Section -->
+    <section class="quiz-section" id="quizSection">
 
-    <h2>CREATE YOUR QUIZ</h2>
+        <h2 id="quizTitle">YOUR QUIZ</h2>
 
-    <p>What would you like to learn today?</p>
+        <p id="questionNumber">Question 1</p>
 
-    <input
-        type="text"
-        id="topicInput"
-        list="btechSubjects"
-        placeholder="Search or enter a subject..."
-    >
+        <h3 id="questionText">
+            Your question will appear here.
+        </h3>
 
-    <datalist id="btechSubjects">
-        <option value="Engineering Mathematics">
-        <option value="Engineering Physics">
-        <option value="Programming in C">
-        <option value="C++ Programming">
-        <option value="Python Programming">
-        <option value="Java Programming">
-        <option value="Data Structures">
-        <option value="Computer Networks">
-        <option value="Operating Systems">
-        <option value="Database Management Systems">
-        <option value="Artificial Intelligence">
-        <option value="Machine Learning">
-        <option value="Web Development">
-        <option value="Digital Electronics">
-        <option value="Electrical Machines">
-        <option value="Thermodynamics">
-        <option value="Fluid Mechanics">
-        <option value="Structural Engineering">
-        <option value="Robotics">
-        <option value="Cyber Security">
-        <option value="Cloud Computing">
-    </datalist>
+        <div id="optionsContainer"></div>
 
-    <select id="difficulty">
-        <option value="Easy">Easy</option>
-        <option value="Medium" selected>Medium</option>
-        <option value="Hard">Hard</option>
-    </select>
+        <button id="nextBtn">
+            NEXT QUESTION →
+        </button>
 
-    <select id="questionCount">
-        <option value="5">5 Questions</option>
-        <option value="10" selected>10 Questions</option>
-        <option value="15">15 Questions</option>
-        <option value="20">20 Questions</option>
-    </select>
+        <h3 id="scoreDisplay"></h3>
 
-    <button id="generateBtn">
-        GENERATE QUIZ →
-    </button>
+    </section>
 
-</section>
-
-<!-- QUIZ DISPLAY SECTION -->
-
-<section class="quiz-section" id="quizSection">
-
-    <h2 id="quizTitle">YOUR QUIZ</h2>
-
-    <p id="questionNumber">Question 1</p>
-
-    <h3 id="questionText">Your question will appear here.</h3>
-
-    <div id="optionsContainer"></div>
-
-    <button id="nextBtn">
-        NEXT QUESTION →
-    </button>
-
-    <h3 id="scoreDisplay"></h3>
-
-</section>
-
-<script src="script.js"></script>
+    <!-- JavaScript -->
+    <script src="./script.js" defer></script>
 
 </body>
 </html>
