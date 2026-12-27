@@ -1,0 +1,241 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>QUIZVERSE | Beyond Ordinary Quizzes</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+
+        <h2>🧠 QUIZVERSE</h2>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#explore" class="nav-btn">Explore</a>
+        </div>
+
+    </nav>
+
+    <!-- Main Welcome Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="tagline">
+                WELCOME TO THE WORLD OF KNOWLEDGE
+            </p>
+
+            <h1>
+                THINK SMARTER.<br>
+                PLAY HARDER.<br>
+                <span>BE A LEGEND.</span>
+            </h1>
+
+            <p class="description">
+                Challenge your brain, explore new worlds,
+                earn rewards and discover your true potential.
+            </p>
+
+            <button class="start-btn" id="startBtn">
+                START YOUR JOURNEY →
+            </button>
+
+            <p class="small-text">
+                Learn • Play • Challenge • Conquer
+            </p>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img
+                src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800"
+                alt="Digital learning and technology">
+
+        </div>
+
+    </section>
+
+    <!-- About Section -->
+<section class="about" id="about">
+
+    <h2>WHY QUIZVERSE?</h2>
+
+    <p>
+        An interactive learning experience where
+        knowledge meets entertainment.
+    </p>
+
+</section>
+
+
+
+<!-- Explore Section -->
+<section class="explore" id="explore">
+
+    <h2>EXPLORE QUIZVERSE</h2>
+
+    <p>
+        Choose your challenge, test your knowledge
+        and discover what your brain can do.
+    </p>
+
+    <div class="explore-container">
+
+        <!-- Topic Quiz Card -->
+        <div class="explore-card">
+
+            <div class="card-icon">🧠</div>
+
+            <h3>Topic-Based Quiz</h3>
+
+            <p>
+                Choose any topic and challenge
+                yourself with exciting questions.
+            </p>
+
+            <button class="explore-btn" id="topicBtn">
+                START QUIZ →
+            </button>
+
+        </div>
+
+        <!-- Upload Notes Card -->
+<div class="explore-card">
+
+    <div class="card-icon">📚</div>
+
+    <h3>Upload Notes</h3>
+
+    <p>
+        Upload your notes
+        and turn them into an interactive quiz.
+    </p>
+
+    <button class="explore-btn" id="uploadBtn">
+    UPLOAD NOTES →
+</button>
+
+<input
+    type="file"
+    id="notesFile"
+    accept=".txt,.pdf"
+    hidden
+>
+
+<div id="notesPreview"></div>
+<div class="question-count-box">
+
+    <label for="notesQuestionCount">
+        How many questions do you want?
+    </label>
+
+    <select id="notesQuestionCount">
+        <option value="5">5 Questions</option>
+        <option value="10">10 Questions</option>
+        <option value="15">15 Questions</option>
+        <option value="20">20 Questions</option>
+        <option value="30">30 Questions</option>
+        <option value="50">50 Questions</option>
+        <option value="all">All Questions</option>
+    </select>
+
+</div>
+<button id="generateNotesQuizBtn" class="explore-btn">
+    GENERATE QUIZ FROM NOTES →
+</button>
+</div>
+<!-- Topic Quiz Section -->
+<section class="topic-section" id="topicSection"></section>
+<!-- Topic Quiz Section -->
+
+<section class="topic-section" id="topicSection">
+
+    <h2>CREATE YOUR QUIZ</h2>
+
+    <p>What would you like to learn today?</p>
+
+    <input
+        type="text"
+        id="topicInput"
+        list="btechSubjects"
+        placeholder="Search or enter a subject..."
+    >
+
+    <datalist id="btechSubjects">
+        <option value="Engineering Mathematics">
+        <option value="Engineering Physics">
+        <option value="Programming in C">
+        <option value="C++ Programming">
+        <option value="Python Programming">
+        <option value="Java Programming">
+        <option value="Data Structures">
+        <option value="Computer Networks">
+        <option value="Operating Systems">
+        <option value="Database Management Systems">
+        <option value="Artificial Intelligence">
+        <option value="Machine Learning">
+        <option value="Web Development">
+        <option value="Digital Electronics">
+        <option value="Electrical Machines">
+        <option value="Thermodynamics">
+        <option value="Fluid Mechanics">
+        <option value="Structural Engineering">
+        <option value="Robotics">
+        <option value="Cyber Security">
+        <option value="Cloud Computing">
+    </datalist>
+
+    <select id="difficulty">
+        <option value="Easy">Easy</option>
+        <option value="Medium" selected>Medium</option>
+        <option value="Hard">Hard</option>
+    </select>
+
+    <select id="questionCount">
+        <option value="5">5 Questions</option>
+        <option value="10" selected>10 Questions</option>
+        <option value="15">15 Questions</option>
+        <option value="20">20 Questions</option>
+    </select>
+
+    <button id="generateBtn">
+        GENERATE QUIZ →
+    </button>
+
+</section>
+
+<!-- QUIZ DISPLAY SECTION -->
+
+<section class="quiz-section" id="quizSection">
+
+    <h2 id="quizTitle">YOUR QUIZ</h2>
+
+    <p id="questionNumber">Question 1</p>
+
+    <h3 id="questionText">Your question will appear here.</h3>
+
+    <div id="optionsContainer"></div>
+
+    <button id="nextBtn">
+        NEXT QUESTION →
+    </button>
+
+    <h3 id="scoreDisplay"></h3>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>

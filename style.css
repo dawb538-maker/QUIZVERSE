@@ -1,0 +1,472 @@
+
+/* ===== BASIC SETTINGS ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b0b1b;
+    color: white;
+    overflow-x: hidden;
+}
+
+/* ===== NAVIGATION BAR ===== */
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 22px 8%;
+    background: #111127;
+    border-bottom: 1px solid #29294d;
+}
+
+.navbar h2 {
+    color: #a78bfa;
+    letter-spacing: 2px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #a78bfa;
+}
+
+.nav-btn {
+    padding: 10px 22px;
+    background: #7045df;
+    border: none;
+    border-radius: 20px;
+    color: white;
+    cursor: pointer;
+}
+
+/* ===== HERO SECTION ===== */
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 60px 8%;
+    flex-wrap: wrap;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.tagline {
+    color: #a78bfa;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+    font-size: 12px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #a78bfa;
+}
+
+.description {
+    color: #b8b8cf;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+/* ===== START BUTTON ===== */
+
+.start-btn {
+    padding: 16px 30px;
+    background: linear-gradient(90deg, #7045df, #a855f7);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.start-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 25px #a855f7;
+}
+
+.small-text {
+    color: #a78bfa;
+    margin-top: 25px;
+}
+
+/* ===== IMAGE ===== */
+
+.hero-image img {
+    width: 100%;
+    max-width: 430px;
+    border-radius: 25px;
+    box-shadow: 0 0 35px #7045df66;
+}
+
+/* ===== ABOUT SECTION ===== */
+
+.about {
+    text-align: center;
+    padding: 65px 20px;
+    background: #15152d;
+}
+
+.about h2 {
+    color: #a78bfa;
+    margin-bottom: 15px;
+}
+
+.about p {
+    color: #c4c4d8;
+}
+
+/* ===== MOBILE RESPONSIVE DESIGN ===== */
+
+@media (max-width: 650px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        text-align: center;
+        justify-content: center;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+}
+/* Navigation Hover Animation */
+
+.nav-links a {
+    transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #a855f7;
+    transform: translateY(-3px);
+}
+
+/* EXPLORE SECTION */
+
+.explore {
+    padding: 100px 10%;
+    text-align: center;
+    background: linear-gradient(135deg, #100d27, #211442);
+    color: white;
+}
+
+.explore h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.explore > p {
+    color: #c5bedb;
+    font-size: 17px;
+    margin-bottom: 50px;
+}
+
+/* EXPLORE CARDS */
+
+.explore-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.explore-card {
+    width: 300px;
+    padding: 35px 25px;
+    border-radius: 20px;
+    background: linear-gradient(145deg, #29204b, #17112f);
+    border: 1px solid #59418b;
+    transition: 0.3s ease;
+}
+
+.explore-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 35px rgba(130, 80, 255, 0.25);
+}
+
+.card-icon {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.explore-card h3 {
+    font-size: 23px;
+    margin-bottom: 15px;
+    color: #ffffff;
+}
+
+.explore-card p {
+    color: #c5bedb;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.explore-btn {
+    padding: 13px 25px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(90deg, #8b5cf6, #c084fc);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.explore-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 20px rgba(192, 132, 252, 0.4);
+}
+
+/* TOPIC QUIZ SECTION */
+
+.topic-section {
+    display: none;
+    padding: 80px 20px;
+    text-align: center;
+    background: #15102d;
+    color: white;
+}
+
+.topic-section h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.topic-section p {
+    color: #c5bedb;
+    margin-bottom: 30px;
+}
+
+.topic-section input {
+    width: 80%;
+    max-width: 400px;
+    padding: 15px;
+    border: 1px solid #8b5cf6;
+    border-radius: 10px;
+    outline: none;
+    background: #29204b;
+    color: white;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.topic-section input::placeholder {
+    color: #aaa0c5;
+}
+
+.topic-section button {
+    display: block;
+    margin: auto;
+    padding: 14px 30px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(90deg, #8b5cf6, #c084fc);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+/* QUIZ SETTINGS DROPDOWNS */
+
+.topic-section select {
+    width: 80%;
+    max-width: 400px;
+    padding: 15px;
+    margin: 10px auto;
+    display: block;
+    border: 1px solid #8b5cf6;
+    border-radius: 10px;
+    background: #29204b;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    outline: none;
+}
+
+.topic-section select option {
+    background: #29204b;
+    color: white;
+}
+
+/* TOPIC QUIZ SECTION */
+
+.topic-section {
+    display: none;
+    padding: 80px 20px;
+    text-align: center;
+    background: #15102d;
+    color: white;
+}
+
+.topic-section h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.topic-section p {
+    color: #c5bedb;
+    margin-bottom: 30px;
+}
+
+.topic-section input {
+    width: 80%;
+    max-width: 400px;
+    padding: 15px;
+    border: 1px solid #8b5cf6;
+    border-radius: 10px;
+    background: #29204b;
+    color: white;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.topic-section input::placeholder {
+    color: #aaa0c5;
+}
+
+.topic-section select {
+    width: 80%;
+    max-width: 400px;
+    padding: 15px;
+    margin: 10px auto;
+    display: block;
+    border: 1px solid #8b5cf6;
+    border-radius: 10px;
+    background: #29204b;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.topic-section select option {
+    background: #29204b;
+    color: white;
+}
+
+.topic-section button {
+    display: block;
+    margin: 20px auto;
+    padding: 14px 30px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(90deg, #8b5cf6, #c084fc);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* QUIZ DISPLAY SECTION */
+
+.quiz-section {
+    display: none;
+    padding: 70px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #100d27, #211442);
+    color: white;
+}
+
+.quiz-section h2 {
+    font-size: 34px;
+    margin-bottom: 20px;
+}
+
+.quiz-section h3 {
+    margin: 25px 0;
+}
+
+#questionNumber {
+    color: #c084fc;
+    font-size: 18px;
+}
+
+#optionsContainer {
+    max-width: 500px;
+    margin: 25px auto;
+}
+
+#optionsContainer button {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    margin: 12px 0;
+    border: 1px solid #8b5cf6;
+    border-radius: 12px;
+    background: #29204b;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#optionsContainer button:hover {
+    background: #6841b5;
+}
+
+#nextBtn {
+    padding: 14px 30px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(90deg, #8b5cf6, #c084fc);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+#notesPreview {
+    margin-top: 25px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+    color: white;
+    white-space: normal;
+}
+
+#notesPreview {
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: 20px;
+    text-align: left;
+}
+
+#notesPreview pre {
+    white-space: pre;
+    overflow-x: auto;
+    overflow-y: hidden;
+    font-family: inherit;
+    line-height: 1.6;
+}
